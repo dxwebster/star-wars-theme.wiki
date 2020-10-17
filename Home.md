@@ -12,7 +12,7 @@ Ao trocar o tema ele busca os personagens correspondentes. Por exemplo, ao selec
 <p align=center>
 
 <h5 align=center>
-<img src="https://github.com/dxwebster/Star-Wars-Toggle-Theme/readme/Capa2.gif"><br>
+<img src="https://github.com/dxwebster/Star-Wars-Toggle-Theme/blob/master/readme/Capa2.gif"><br>
 
 🎨 Design por [Adriana Lima](https://github.com/dxwebster)
 
